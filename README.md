@@ -10,3 +10,8 @@ passionate about data science and space technology
 ##Project
 📌 Satellite Telemetry Analysis
 --> Detecting anomalies in satellite data
+tech used:
+Python
+Pandas
+Matplotlib
+
